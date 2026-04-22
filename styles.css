@@ -1,0 +1,32 @@
+body{
+     background-image: url("img/faded-office.png");
+    background-size: cover;
+}
+    
+#hero{
+    color: #020202;
+    font-family: "Open Sans";
+    width: 250px;
+}    
+
+button{
+    padding: 10px 20px;
+    border: 0ex ;
+    background: #0ea5e9;
+    color: azure;
+    font-family: "Open Sans";
+}
+
+#stnc {
+    padding-bottom: 30px;
+}
+
+
+.open-sans-<uniquifier> {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
